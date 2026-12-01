@@ -1,0 +1,7 @@
+(7,5)/F8, JCN: 1 MDS gammas, all confirmed MDS: True; NMDS control gamma rejected: True
+(8,4)/F16, V: 8 MDS gammas, all confirmed MDS: True; NMDS control gamma rejected: True
+(16,12)/F32, V: 16 MDS gammas, all confirmed MDS: True; NMDS control gamma rejected: True
+(32,28)/F64, V: 32 MDS gammas, all confirmed MDS: True; NMDS control gamma rejected: True
+(9,3)/F16, greedy: 1 MDS gammas, all confirmed MDS: True; NMDS control gamma rejected: True
+(17,3)/F32, greedy: 1 MDS gammas, all confirmed MDS: True; NMDS control gamma rejected: True
+(33,3)/F64, greedy: 1 MDS gammas, all confirmed MDS: True; NMDS control gamma rejected: True

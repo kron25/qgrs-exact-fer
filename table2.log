@@ -1,0 +1,3 @@
+(7,5)/F8: tests=1,176 ops=16,464 (1.646e+04); Alg1 additions=112 counters=24; ratio=1.47e+02
+(28,24)/F32: tests=20,311,200 ops=2,274,854,400 (2.275e+09); Alg1 additions=3,584 counters=160; ratio=6.35e+05
+(60,56)/F64: tests=1,966,144,320 ops=471,874,636,800 (4.719e+11); Alg1 additions=15,360 counters=320; ratio=3.07e+07

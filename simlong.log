@@ -1,0 +1,10 @@
+{'code': '28_24', 'gamma': 'b^10', 'channel': 'AWGN', 'ebn0': 7, 'frames': 50000, 'fe': 224, 'secs': 2}
+{'code': '28_24', 'gamma': 'b^10', 'channel': 'AWGN', 'ebn0': 9, 'frames': 410000, 'fe': 5, 'secs': 4}
+{'code': '28_24', 'gamma': 'b^10', 'channel': 'Rayleigh', 'ebn0': 20, 'frames': 12000, 'fe': 212, 'secs': 1}
+{'code': '28_24', 'gamma': 'b^10', 'channel': 'AWGN', 'ebn0': 8, 'frames': 410000, 'fe': 188, 'secs': 7}
+{'code': '28_24', 'gamma': 'b^10', 'channel': 'Rayleigh', 'ebn0': 25, 'frames': 158000, 'fe': 200, 'secs': 6}
+{'code': '28_24', 'gamma': 'b^10', 'channel': 'Rayleigh', 'ebn0': 30, 'frames': 410000, 'fe': 56, 'secs': 8}
+{'code': '60_56', 'gamma': 'b^62', 'channel': 'AWGN', 'ebn0': 7, 'frames': 12000, 'fe': 210, 'secs': 5}
+{'code': '60_56', 'gamma': 'b^62', 'channel': 'Rayleigh', 'ebn0': 25, 'frames': 20000, 'fe': 209, 'secs': 11}
+{'code': '60_56', 'gamma': 'b^62', 'channel': 'AWGN', 'ebn0': 8, 'frames': 174000, 'fe': 216, 'secs': 22}
+{'code': '60_56', 'gamma': 'b^62', 'channel': 'Rayleigh', 'ebn0': 30, 'frames': 222000, 'fe': 215, 'secs': 24}

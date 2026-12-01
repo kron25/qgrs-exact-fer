@@ -1,0 +1,17 @@
+('block', '16_12_MDS', 'Rayleigh', '16', '1') pts 6 ratio 0.921-1.047 max|z| 1.1
+('block', '16_12_MDS', 'Rayleigh', '4', '1') pts 9 ratio 0.903-1.089 max|z| 1.4
+('block', '16_12_MDS', 'Rayleigh', '8', '1') pts 7 ratio 0.919-1.058 max|z| 1.1
+('block', '16_12_NMDS', 'Rayleigh', '16', '1') pts 7 ratio 0.976-1.159 max|z| 2.2
+('block', '16_12_NMDS', 'Rayleigh', '4', '1') pts 9 ratio 0.933-1.052 max|z| 1.5
+('block', '16_12_NMDS', 'Rayleigh', '8', '1') pts 8 ratio 0.895-1.855 max|z| 2.7
+('qam', '32_28_MDS', 'AWGN', '0', '1') pts 6 ratio 0.920-1.067 max|z| 1.5
+('qam', '32_28_MDS', 'Rayleigh', '0', '1') pts 6 ratio 0.878-1.046 max|z| 0.7
+('qam', '32_28_NMDS', 'AWGN', '0', '1') pts 6 ratio 0.831-1.044 max|z| 2.4
+('qam', '32_28_NMDS', 'Rayleigh', '0', '1') pts 6 ratio 0.938-1.127 max|z| 1.8
+('qam', '8_4_MDS', 'AWGN', '0', '0') pts 7 ratio 0.943-1.147 max|z| 2.1
+('qam', '8_4_MDS', 'AWGN', '0', '1') pts 7 ratio 0.934-1.007 max|z| 1.0
+('qam', '8_4_MDS', 'Rayleigh', '0', '1') pts 6 ratio 0.974-1.314 max|z| 2.7
+('qam', '8_4_NMDS', 'AWGN', '0', '0') pts 7 ratio 0.925-1.015 max|z| 1.1
+('qam', '8_4_NMDS', 'AWGN', '0', '1') pts 7 ratio 0.903-1.002 max|z| 1.4
+('qam', '8_4_NMDS', 'Rayleigh', '0', '1') pts 7 ratio 0.838-1.369 max|z| 2.1
+all 111 0.831-1.855 | >1000FE 39 0.982-1.017 | |z|>2: 8 |z|>3: 0

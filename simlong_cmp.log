@@ -1,0 +1,10 @@
+28_24 AWGN 7 224 sim=4.480e-03 exact=5.036e-03 ratio=0.890 z=-1.65
+28_24 AWGN 9 5 sim=1.220e-05 exact=1.891e-05 ratio=0.645 z=-0.79
+28_24 Rayleigh 20 212 sim=1.767e-02 exact=1.585e-02 ratio=1.115 z=1.67
+28_24 AWGN 8 188 sim=4.585e-04 exact=4.001e-04 ratio=1.146 z=2.00
+28_24 Rayleigh 25 200 sim=1.266e-03 exact=1.399e-03 ratio=0.905 z=-1.35
+28_24 Rayleigh 30 56 sim=1.366e-04 exact=1.309e-04 ratio=1.044 z=0.33
+60_56 AWGN 7 210 sim=1.750e-02 exact=1.828e-02 ratio=0.957 z=-0.62
+60_56 Rayleigh 25 209 sim=1.045e-02 exact=1.036e-02 ratio=1.009 z=0.13
+60_56 AWGN 8 216 sim=1.241e-03 exact=1.219e-03 ratio=1.018 z=0.27
+60_56 Rayleigh 30 215 sim=9.685e-04 exact=9.671e-04 ratio=1.001 z=0.02

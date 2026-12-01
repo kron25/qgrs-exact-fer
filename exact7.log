@@ -1,0 +1,136 @@
+qam   8_4_MDS    Rayleigh L=0  scr=1    0 FE=1967 sim=9.835e-01 exact=9.817e-01 ratio=1.002
+qam   8_4_MDS    AWGN     L=0  scr=1    0 FE=1939 sim=9.695e-01 exact=9.683e-01 ratio=1.001
+qam   8_4_NMDS   AWGN     L=0  scr=1    0 FE=1938 sim=9.690e-01 exact=9.698e-01 ratio=0.999
+qam   8_4_MDS    AWGN     L=0  scr=0    0 FE=1944 sim=9.720e-01 exact=9.683e-01 ratio=1.004
+qam   8_4_NMDS   AWGN     L=0  scr=0    0 FE=1943 sim=9.715e-01 exact=9.698e-01 ratio=1.002
+qam   8_4_NMDS   Rayleigh L=0  scr=1    0 FE=1969 sim=9.845e-01 exact=9.826e-01 ratio=1.002
+block 16_12_MDS  Rayleigh L=4  scr=1    0 FE=1986 sim=9.930e-01 exact=9.886e-01 ratio=1.004
+block 16_12_MDS  Rayleigh L=8  scr=1    0 FE=1994 sim=9.970e-01 exact=9.973e-01 ratio=1.000
+block 16_12_MDS  Rayleigh L=16 scr=1    0 FE=1999 sim=9.995e-01 exact=9.992e-01 ratio=1.000
+block 16_12_NMDS Rayleigh L=4  scr=1    0 FE=1979 sim=9.895e-01 exact=9.892e-01 ratio=1.000
+block 16_12_NMDS Rayleigh L=8  scr=1    0 FE=1995 sim=9.975e-01 exact=9.975e-01 ratio=1.000
+block 16_12_NMDS Rayleigh L=16 scr=1    0 FE=1996 sim=9.980e-01 exact=9.993e-01 ratio=0.999
+qam   8_4_MDS    AWGN     L=0  scr=1    2 FE=1792 sim=8.960e-01 exact=8.986e-01 ratio=0.997
+qam   8_4_MDS    AWGN     L=0  scr=0    2 FE=1798 sim=8.990e-01 exact=8.986e-01 ratio=1.000
+qam   8_4_NMDS   AWGN     L=0  scr=1    2 FE=1794 sim=8.970e-01 exact=9.029e-01 ratio=0.993
+qam   8_4_NMDS   AWGN     L=0  scr=0    2 FE=1813 sim=9.065e-01 exact=9.029e-01 ratio=1.004
+qam   8_4_MDS    AWGN     L=0  scr=1    4 FE=1437 sim=7.185e-01 exact=7.211e-01 ratio=0.996
+qam   8_4_MDS    AWGN     L=0  scr=0    4 FE=1437 sim=7.185e-01 exact=7.211e-01 ratio=0.996
+qam   8_4_NMDS   AWGN     L=0  scr=1    4 FE=1443 sim=7.215e-01 exact=7.313e-01 ratio=0.987
+qam   8_4_NMDS   AWGN     L=0  scr=0    4 FE=1466 sim=7.330e-01 exact=7.313e-01 ratio=1.002
+qam   8_4_MDS    Rayleigh L=0  scr=1    5 FE=1586 sim=7.930e-01 exact=7.898e-01 ratio=1.004
+qam   8_4_NMDS   Rayleigh L=0  scr=1    5 FE=1568 sim=7.840e-01 exact=7.982e-01 ratio=0.982
+block 16_12_MDS  Rayleigh L=4  scr=1    5 FE=1485 sim=7.425e-01 exact=7.379e-01 ratio=1.006
+block 16_12_MDS  Rayleigh L=8  scr=1    5 FE=1629 sim=8.145e-01 exact=8.061e-01 ratio=1.010
+block 16_12_MDS  Rayleigh L=16 scr=1    5 FE=1721 sim=8.605e-01 exact=8.559e-01 ratio=1.005
+block 16_12_NMDS Rayleigh L=4  scr=1    5 FE=1517 sim=7.585e-01 exact=7.460e-01 ratio=1.017
+block 16_12_NMDS Rayleigh L=8  scr=1    5 FE=1618 sim=8.090e-01 exact=8.131e-01 ratio=0.995
+block 16_12_NMDS Rayleigh L=16 scr=1    5 FE=1736 sim=8.680e-01 exact=8.646e-01 ratio=1.004
+qam   8_4_MDS    AWGN     L=0  scr=1    6 FE= 817 sim=4.085e-01 exact=4.135e-01 ratio=0.988
+qam   8_4_MDS    AWGN     L=0  scr=0    6 FE= 836 sim=4.180e-01 exact=4.135e-01 ratio=1.011
+qam   8_4_NMDS   AWGN     L=0  scr=1    6 FE= 861 sim=4.305e-01 exact=4.296e-01 ratio=1.002
+qam   8_4_MDS    AWGN     L=0  scr=1    8 FE= 251 sim=1.255e-01 exact=1.246e-01 ratio=1.007
+qam   8_4_NMDS   AWGN     L=0  scr=0    6 FE= 858 sim=4.290e-01 exact=4.296e-01 ratio=0.999
+qam   8_4_MDS    AWGN     L=0  scr=0    8 FE= 235 sim=1.175e-01 exact=1.246e-01 ratio=0.943
+qam   8_4_NMDS   AWGN     L=0  scr=1    8 FE= 258 sim=1.290e-01 exact=1.379e-01 ratio=0.935
+qam   8_4_NMDS   AWGN     L=0  scr=0    8 FE= 262 sim=1.310e-01 exact=1.379e-01 ratio=0.950
+qam   8_4_MDS    Rayleigh L=0  scr=1   10 FE= 551 sim=2.755e-01 exact=2.746e-01 ratio=1.003
+qam   8_4_MDS    AWGN     L=0  scr=1   10 FE= 220 sim=1.222e-02 exact=1.309e-02 ratio=0.934
+qam   8_4_MDS    AWGN     L=0  scr=0   10 FE= 209 sim=1.493e-02 exact=1.309e-02 ratio=1.141
+qam   8_4_NMDS   AWGN     L=0  scr=1   10 FE= 220 sim=1.571e-02 exact=1.740e-02 ratio=0.903
+qam   8_4_NMDS   Rayleigh L=0  scr=1   10 FE= 629 sim=3.145e-01 exact=2.915e-01 ratio=1.079
+qam   8_4_NMDS   AWGN     L=0  scr=0   10 FE= 212 sim=1.767e-02 exact=1.740e-02 ratio=1.015
+block 16_12_MDS  Rayleigh L=4  scr=1   10 FE= 584 sim=2.920e-01 exact=2.989e-01 ratio=0.977
+block 16_12_MDS  Rayleigh L=8  scr=1   10 FE= 535 sim=2.675e-01 exact=2.638e-01 ratio=1.014
+block 16_12_MDS  Rayleigh L=16 scr=1   10 FE= 504 sim=2.520e-01 exact=2.407e-01 ratio=1.047
+block 16_12_NMDS Rayleigh L=4  scr=1   10 FE= 578 sim=2.890e-01 exact=3.078e-01 ratio=0.939
+block 16_12_NMDS Rayleigh L=8  scr=1   10 FE= 563 sim=2.815e-01 exact=2.729e-01 ratio=1.031
+block 16_12_NMDS Rayleigh L=16 scr=1   10 FE= 540 sim=2.700e-01 exact=2.644e-01 ratio=1.021
+qam   8_4_MDS    AWGN     L=0  scr=1   12 FE= 204 sim=2.873e-04 exact=2.873e-04 ratio=1.000
+qam   8_4_MDS    AWGN     L=0  scr=0   12 FE= 201 sim=3.295e-04 exact=2.873e-04 ratio=1.147
+qam   8_4_NMDS   AWGN     L=0  scr=1   12 FE= 205 sim=6.447e-04 exact=6.915e-04 ratio=0.932
+qam   8_4_NMDS   AWGN     L=0  scr=0   12 FE= 211 sim=6.394e-04 exact=6.915e-04 ratio=0.925
+qam   8_4_MDS    AWGN     L=0  scr=1   14 FE=   1 sim=9.901e-07 exact=6.641e-07 ratio=1.491
+qam   8_4_MDS    AWGN     L=0  scr=0   14 FE=   0 sim=0.000e+00 exact=6.641e-07 ratio=0.000
+qam   8_4_NMDS   AWGN     L=0  scr=1   14 FE=   8 sim=7.921e-06 exact=8.117e-06 ratio=0.976
+qam   8_4_NMDS   AWGN     L=0  scr=0   14 FE=   9 sim=8.911e-06 exact=8.117e-06 ratio=1.098
+qam   8_4_NMDS   Rayleigh L=0  scr=1   15 FE= 240 sim=4.000e-02 exact=3.661e-02 ratio=1.092
+qam   8_4_MDS    Rayleigh L=0  scr=1   15 FE= 230 sim=2.875e-02 exact=2.952e-02 ratio=0.974
+block 16_12_MDS  Rayleigh L=4  scr=1   15 FE= 366 sim=9.150e-02 exact=9.304e-02 ratio=0.983
+block 16_12_MDS  Rayleigh L=8  scr=1   15 FE= 227 sim=3.783e-02 exact=4.072e-02 ratio=0.929
+block 16_12_NMDS Rayleigh L=4  scr=1   15 FE= 405 sim=1.013e-01 exact=9.700e-02 ratio=1.044
+block 16_12_MDS  Rayleigh L=16 scr=1   15 FE= 212 sim=1.767e-02 exact=1.906e-02 ratio=0.927
+block 16_12_NMDS Rayleigh L=8  scr=1   15 FE= 259 sim=4.317e-02 exact=4.302e-02 ratio=1.003
+block 16_12_NMDS Rayleigh L=16 scr=1   15 FE= 211 sim=2.637e-02 exact=2.702e-02 ratio=0.976
+qam   8_4_MDS    Rayleigh L=0  scr=1   20 FE= 205 sim=1.737e-03 exact=1.500e-03 ratio=1.158
+qam   8_4_NMDS   Rayleigh L=0  scr=1   20 FE= 202 sim=2.590e-03 exact=2.718e-03 ratio=0.953
+block 16_12_MDS  Rayleigh L=4  scr=1   20 FE= 206 sim=2.575e-02 exact=2.851e-02 ratio=0.903
+block 16_12_MDS  Rayleigh L=8  scr=1   20 FE= 208 sim=4.952e-03 exact=4.679e-03 ratio=1.058
+block 16_12_NMDS Rayleigh L=4  scr=1   20 FE= 223 sim=2.788e-02 exact=2.988e-02 ratio=0.933
+block 16_12_NMDS Rayleigh L=8  scr=1   20 FE= 218 sim=5.190e-03 exact=4.992e-03 ratio=1.040
+block 16_12_NMDS Rayleigh L=16 scr=1   20 FE= 206 sim=2.020e-03 exact=2.021e-03 ratio=1.000
+block 16_12_MDS  Rayleigh L=16 scr=1   20 FE= 205 sim=8.071e-04 exact=8.280e-04 ratio=0.975
+qam   8_4_MDS    Rayleigh L=0  scr=1   25 FE=  74 sim=7.327e-05 exact=5.574e-05 ratio=1.314
+qam   8_4_NMDS   Rayleigh L=0  scr=1   25 FE= 171 sim=1.693e-04 exact=2.019e-04 ratio=0.838
+block 16_12_MDS  Rayleigh L=4  scr=1   25 FE= 213 sim=9.682e-03 exact=8.889e-03 ratio=1.089
+block 16_12_MDS  Rayleigh L=8  scr=1   25 FE= 203 sim=4.721e-04 exact=4.889e-04 ratio=0.966
+block 16_12_NMDS Rayleigh L=4  scr=1   25 FE= 202 sim=9.182e-03 exact=9.335e-03 ratio=0.984
+block 16_12_MDS  Rayleigh L=16 scr=1   25 FE=  27 sim=2.673e-05 exact=2.903e-05 ratio=0.921
+block 16_12_NMDS Rayleigh L=8  scr=1   25 FE= 202 sim=4.698e-04 exact=5.234e-04 ratio=0.898
+qam   8_4_MDS    Rayleigh L=0  scr=1   30 FE=   5 sim=4.950e-06 exact=1.857e-06 ratio=2.666
+qam   8_4_NMDS   Rayleigh L=0  scr=1   30 FE=  24 sim=2.376e-05 exact=1.736e-05 ratio=1.369
+block 16_12_MDS  Rayleigh L=4  scr=1   30 FE= 212 sim=2.718e-03 exact=2.797e-03 ratio=0.972
+block 16_12_NMDS Rayleigh L=16 scr=1   25 FE= 193 sim=1.911e-04 exact=1.648e-04 ratio=1.159
+block 16_12_MDS  Rayleigh L=8  scr=1   30 FE=  46 sim=4.554e-05 exact=4.957e-05 ratio=0.919
+block 16_12_NMDS Rayleigh L=4  scr=1   30 FE= 204 sim=3.091e-03 exact=2.939e-03 ratio=1.052
+block 16_12_MDS  Rayleigh L=16 scr=1   30 FE=   1 sim=9.901e-07 exact=9.489e-07 ratio=1.043
+block 16_12_NMDS Rayleigh L=16 scr=1   30 FE=  16 sim=1.584e-05 exact=1.510e-05 ratio=1.049
+qam   8_4_MDS    Rayleigh L=0  scr=1   35 FE=   0 sim=0.000e+00 exact=5.971e-08 ratio=0.000
+block 16_12_NMDS Rayleigh L=8  scr=1   30 FE=  48 sim=4.752e-05 exact=5.313e-05 ratio=0.895
+qam   8_4_NMDS   Rayleigh L=0  scr=1   35 FE=   0 sim=0.000e+00 exact=1.640e-06 ratio=0.000
+block 16_12_MDS  Rayleigh L=4  scr=1   35 FE= 203 sim=9.144e-04 exact=8.831e-04 ratio=1.035
+block 16_12_MDS  Rayleigh L=8  scr=1   35 FE=   6 sim=5.941e-06 exact=4.979e-06 ratio=1.193
+block 16_12_MDS  Rayleigh L=16 scr=1   35 FE=   0 sim=0.000e+00 exact=3.032e-08 ratio=0.000
+block 16_12_NMDS Rayleigh L=4  scr=1   35 FE= 215 sim=9.685e-04 exact=9.282e-04 ratio=1.043
+block 16_12_NMDS Rayleigh L=8  scr=1   35 FE=  10 sim=9.901e-06 exact=5.338e-06 ratio=1.855
+block 16_12_NMDS Rayleigh L=16 scr=1   35 FE=   1 sim=9.901e-07 exact=1.464e-06 ratio=0.676
+qam   8_4_MDS    Rayleigh L=0  scr=1   40 FE=   0 sim=0.000e+00 exact=1.898e-09 ratio=0.000
+qam   8_4_NMDS   Rayleigh L=0  scr=1   40 FE=   0 sim=0.000e+00 exact=1.608e-07 ratio=0.000
+block 16_12_MDS  Rayleigh L=4  scr=1   40 FE= 201 sim=2.913e-04 exact=2.791e-04 ratio=1.044
+block 16_12_MDS  Rayleigh L=8  scr=1   40 FE=   1 sim=9.901e-07 exact=4.986e-07 ratio=1.986
+block 16_12_MDS  Rayleigh L=16 scr=1   40 FE=   0 sim=0.000e+00 exact=9.621e-10 ratio=0.000
+block 16_12_NMDS Rayleigh L=4  scr=1   40 FE= 204 sim=3.045e-04 exact=2.934e-04 ratio=1.038
+block 16_12_NMDS Rayleigh L=8  scr=1   40 FE=   0 sim=0.000e+00 exact=5.346e-07 ratio=0.000
+block 16_12_NMDS Rayleigh L=16 scr=1   40 FE=   0 sim=0.000e+00 exact=1.449e-07 ratio=0.000
+qam   32_28_MDS  AWGN     L=0  scr=1    6 FE=2000 sim=1.000e+00 exact=1.000e+00 ratio=1.000
+qam   32_28_NMDS AWGN     L=0  scr=1    6 FE=2000 sim=1.000e+00 exact=1.000e+00 ratio=1.000
+qam   32_28_MDS  AWGN     L=0  scr=1    8 FE=2000 sim=1.000e+00 exact=9.997e-01 ratio=1.000
+qam   32_28_NMDS AWGN     L=0  scr=1    8 FE=2000 sim=1.000e+00 exact=9.997e-01 ratio=1.000
+qam   32_28_MDS  AWGN     L=0  scr=1   10 FE=1910 sim=9.550e-01 exact=9.570e-01 ratio=0.998
+qam   32_28_MDS  Rayleigh L=0  scr=1   10 FE=2000 sim=1.000e+00 exact=9.999e-01 ratio=1.000
+qam   32_28_NMDS AWGN     L=0  scr=1   10 FE=1911 sim=9.555e-01 exact=9.602e-01 ratio=0.995
+qam   32_28_NMDS Rayleigh L=0  scr=1   10 FE=2000 sim=1.000e+00 exact=9.999e-01 ratio=1.000
+qam   32_28_MDS  AWGN     L=0  scr=1   12 FE= 902 sim=4.510e-01 exact=4.755e-01 ratio=0.949
+qam   32_28_NMDS AWGN     L=0  scr=1   12 FE=1015 sim=5.075e-01 exact=5.008e-01 ratio=1.013
+qam   32_28_MDS  AWGN     L=0  scr=1   14 FE= 257 sim=3.213e-02 exact=3.012e-02 ratio=1.067
+qam   32_28_NMDS AWGN     L=0  scr=1   14 FE= 207 sim=3.450e-02 exact=4.150e-02 ratio=0.831
+qam   32_28_MDS  Rayleigh L=0  scr=1   15 FE=1785 sim=8.925e-01 exact=8.896e-01 ratio=1.003
+qam   32_28_NMDS Rayleigh L=0  scr=1   15 FE=1778 sim=8.890e-01 exact=8.976e-01 ratio=0.990
+qam   32_28_MDS  AWGN     L=0  scr=1   16 FE=  39 sim=9.512e-05 exact=1.034e-04 ratio=0.920
+qam   32_28_NMDS AWGN     L=0  scr=1   16 FE= 193 sim=4.707e-04 exact=4.509e-04 ratio=1.044
+qam   32_28_MDS  AWGN     L=0  scr=1   18 FE=   0 sim=0.000e+00 exact=9.640e-09 ratio=0.000
+qam   32_28_NMDS AWGN     L=0  scr=1   18 FE=   0 sim=0.000e+00 exact=7.545e-07 ratio=0.000
+qam   32_28_MDS  Rayleigh L=0  scr=1   20 FE= 528 sim=2.640e-01 exact=2.586e-01 ratio=1.021
+qam   32_28_MDS  AWGN     L=0  scr=1   20 FE=   0 sim=0.000e+00 exact=5.009e-15 ratio=0.000
+qam   32_28_NMDS AWGN     L=0  scr=1   20 FE=   0 sim=0.000e+00 exact=4.824e-11 ratio=0.000
+qam   32_28_NMDS Rayleigh L=0  scr=1   20 FE= 587 sim=2.935e-01 exact=2.866e-01 ratio=1.024
+qam   32_28_NMDS Rayleigh L=0  scr=1   25 FE= 265 sim=3.313e-02 exact=2.993e-02 ratio=1.107
+qam   32_28_MDS  Rayleigh L=0  scr=1   25 FE= 212 sim=2.120e-02 exact=2.027e-02 ratio=1.046
+qam   32_28_NMDS Rayleigh L=0  scr=1   30 FE= 204 sim=2.615e-03 exact=2.320e-03 ratio=1.127
+qam   32_28_MDS  Rayleigh L=0  scr=1   35 FE=  11 sim=2.683e-05 exact=3.054e-05 ratio=0.878
+qam   32_28_MDS  Rayleigh L=0  scr=1   30 FE= 201 sim=8.445e-04 exact=8.738e-04 ratio=0.967
+qam   32_28_MDS  Rayleigh L=0  scr=1   40 FE=   3 sim=7.317e-06 exact=9.972e-07 ratio=7.338
+qam   32_28_NMDS Rayleigh L=0  scr=1   35 FE=  75 sim=1.829e-04 exact=1.951e-04 ratio=0.938
+qam   32_28_NMDS Rayleigh L=0  scr=1   40 FE=   8 sim=1.951e-05 exact=1.814e-05 ratio=1.076
+qam   32_28_MDS  Rayleigh L=0  scr=1   45 FE=   0 sim=0.000e+00 exact=3.185e-08 ratio=0.000
+qam   32_28_NMDS Rayleigh L=0  scr=1   45 FE=   1 sim=2.439e-06 exact=1.769e-06 ratio=1.379

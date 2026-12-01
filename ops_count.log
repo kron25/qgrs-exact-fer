@@ -1,0 +1,7 @@
+code       ch        dB  E[nu]     Alg2  MSS-MLD  GRS_nk  (mults per info bit)
+7_5_MDS    AWGN       9  1.074      6.2     14.8     3.9
+7_5_MDS    Rayleigh  27  1.116      6.3     14.8     3.9
+8_4_MDS    AWGN       9  1.028      6.7     21.8     4.6
+8_4_MDS    Rayleigh  24  1.016      6.7     21.4     4.5
+16_12_MDS  AWGN       8  1.072      8.0     27.7     4.7
+16_12_MDS  Rayleigh  24  1.112      8.1     28.3     4.7
