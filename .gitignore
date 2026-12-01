@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+search.pkl
+figures/*.png
